@@ -56,15 +56,4 @@ An AI-powered Python developer tool that automates **bilingual Markdown document
 
 <img src="https://streak-stats.demolab.com?user=Amir4b&hide_border=true&background=0B0F19&ring=6C63FF&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=94A3B8" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Amir4b&bg_color=0B0F19&color=E2E8F0&line=6C63FF&point=38BDF8&area=true&hide_border=true" width="95%" />
-
 </div>
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Amir4b&hide_border=true&background=0B0F19&ring=6C63FF&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=94A3B8" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:1E1B4B,100:0B0F19&height=100&section=footer" width="100%"/>
