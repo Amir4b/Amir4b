@@ -54,9 +54,13 @@ An AI-powered Python developer tool that automates **bilingual Markdown document
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Amir4b&show_icons=true&hide_border=true&bg_color=0B0F19&title_color=6C63FF&icon_color=38BDF8&text_color=E2E8F0" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amir4b&layout=compact&hide_border=true&bg_color=0B0F19&title_color=6C63FF&text_color=E2E8F0" />
+<img src="https://streak-stats.demolab.com?user=Amir4b&hide_border=true&background=0B0F19&ring=6C63FF&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=94A3B8" />
 
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Amir4b&bg_color=0B0F19&color=E2E8F0&line=6C63FF&point=38BDF8&area=true&hide_border=true" width="95%" />
+
+</div>
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=Amir4b&hide_border=true&background=0B0F19&ring=6C63FF&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=94A3B8" />
