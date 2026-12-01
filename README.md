@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00c6ff&height=220&section=header&text=Amir4b&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Agents%20Builder%20%7C%20Python%20Developer&descSize=20&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:1E1B4B,100:6C63FF&height=210&section=header&text=Amir4b&fontSize=64&fontColor=F1F5F9&animation=fadeIn&fontAlignY=38&desc=AI%20Agents%20Builder%20%7C%20Python%20Developer&descSize=19&descAlignY=60" width="100%"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Amir4b-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amir4b)
+[![GitHub](https://img.shields.io/badge/GitHub-Amir4b-141B2D?style=for-the-badge&logo=github&logoColor=6C63FF)](https://github.com/Amir4b)
 
 </div>
 
@@ -11,7 +11,7 @@
 ### 👋 About Me
 
 - 🤖 Focused on building **AI Agents**, local LLM workflows, and practical developer tools.
-- 💻 Working with **Python**, **Streamlit**, **C#**, and modern web fundamentals (**HTML5 / CSS3**).
+- 💻 Working with **Python**, **JavaScript**, **C#**, **Streamlit**, and modern web fundamentals (**HTML5 / CSS3**).
 - 🎯 Long-term goal: engineering autonomous AI systems and production-ready AI developer tooling.
 
 ---
@@ -54,13 +54,13 @@ An AI-powered Python developer tool that automates **bilingual Markdown document
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Amir4b&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7f5af0&icon_color=2cb67d&text_color=e0e0e0" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amir4b&layout=compact&hide_border=true&bg_color=0d1117&title_color=7f5af0&text_color=e0e0e0" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Amir4b&show_icons=true&hide_border=true&bg_color=0B0F19&title_color=6C63FF&icon_color=38BDF8&text_color=E2E8F0" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amir4b&layout=compact&hide_border=true&bg_color=0B0F19&title_color=6C63FF&text_color=E2E8F0" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Amir4b&hide_border=true&background=0d1117&ring=7f5af0&fire=ff6b6b&currStreakLabel=2cb67d&sideLabels=e0e0e0&currStreakNum=e0e0e0&sideNums=e0e0e0&dates=888888" />
+<img src="https://streak-stats.demolab.com?user=Amir4b&hide_border=true&background=0B0F19&ring=6C63FF&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=94A3B8" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2575fc,100:6a11cb&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:1E1B4B,100:0B0F19&height=100&section=footer" width="100%"/>
